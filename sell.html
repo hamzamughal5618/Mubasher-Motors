@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sell Your Cars | Mubasher Motors</title>
+    <link rel="icon" type="image/png" href="sher.png">
+    <link rel="stylesheet" href="sell.css">
+    <link rel="stylesheet" media="screen and (max-width: 1413px)" href="sellphone.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..900;1,400..900&family=Atkinson+Hyperlegible+Mono:ital,wght@0,200..800;1,200..800&family=Bree+Serif&family=Capriola&family=Delius&family=Google+Sans+Code&family=Iceland&family=Limelight&family=Patrick+Hand&family=Playwrite+NZ+Basic:wght@100..400&family=Saira+Stencil+One&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&family=Zalando+Sans+SemiExpanded:ital,wght@0,200..900;1,200..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <section class="Navigation">
+        <div id="navbar">
+            <img src="sher.png" alt="">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="new.html">New Cars</a></li>
+                <li><a href="used.html">Used Cars</a></li>
+                <li><a href="sell.html">Sell Cars</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+            <hr class="hr">
+        </div>
+    </section>
+
+    <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="new.html">New Cars</a></li>
+        <li><a href="used.html">Used Cars</a></li>
+        <li><a href="sell.html">Sell Cars</a></li>
+        <li><a href="about.html">About</a></li>
+    </ul>
+
+    <section class="information">
+        <div class="box">
+            <div class="more">
+                <h2>Compulsory Information</h2>
+                <form id="carForm">
+                    <label for="name"> Car Name: </label>
+                    <div>
+                        <input type="name" name="Car Name" id="name" class="vehicles">
+                    </div>
+                    <label for="name1"> Car Model: </label>
+                    <div>
+                        <input type="Car Model" name="Car Model" id="name1" class="vehicles">
+                    </div>
+                    <label for="type"> Car Type: </label>
+                    <select name="Type" id="type">
+                        <option value="Hatchback"> Hatchback </option>
+                        <option value="Sedan"> Sedan </option>
+                        <option value="SUV"> SUV </option>
+                        <option value="Crossover"> Crossover</option>
+                        <option value="Van"> Van </option>
+                        <option value="Pickup"> Pickup </option>
+                        <option value="Luxury">Luxury </option>
+                        <option value="Sports"> Sports </option>
+                        <option value="Electric (EV)"> Electric (EV) </option>
+                        <option value="Hybrid"> Hybrid </option>
+                        <option value="Coupe"> Coupe </option>
+                        <option value="Convertible"> Convertible </option>
+                        <option value="Jeep"> Jeep </option>
+                        <option value="Wagon"> Wagon </option>
+                    </select>
+                    <label for="name2"> Car's Condition: </label>
+                    <div>
+                        <textarea name="Any Damage?" id="name2" rows="10" cols="30" class="vehicles"></textarea>
+                    </div>
+                    <div>
+                        <input type="reset" name="Reset" id="reset" class="vehicles">
+                    </div>
+                    <div>
+                        <input type="submit" name="Submit" id="submit" class="vehicles">
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="footer">
+        <footer class="ftr">
+            Mubasher Motors | &copy; All Rights Are Reserved!
+        </footer>
+    </section>
+
+    <script src="sell.js"></script>
+</body>
+
+</html>

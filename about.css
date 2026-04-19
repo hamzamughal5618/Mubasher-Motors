@@ -1,0 +1,228 @@
+/* CSS UNIVERSAL RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    object-fit: contain;
+}
+
+/* CSS BODY SECTION */
+
+body {
+    background-color: black;
+}
+
+/* NAVIGATION BAR SETTINGS */
+
+.hamburger,
+.nav-links {
+    display: none;
+}
+
+.hr {
+    display: none;
+}
+
+#navbar {
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    height: 103px;
+}
+
+#navbar::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    background-color: black;
+    border-top: 2px solid rgb(101, 255, 101);
+    border-bottom: 2px solid rgb(101, 255, 101);
+    z-index: -2;
+}
+
+#navbar ul {
+    list-style: none;
+    display: flex;
+    margin-top: 41px;
+    margin-left: 500px;
+    margin-left: auto;
+}
+
+#navbar ul li {
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+#navbar ul li a {
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    font-family: 'Capriola', 'sans-serif';
+    font-size: 1.0.5rem;
+    padding: 10px;
+}
+
+#navbar ul li a:hover {
+    color: rgb(101, 255, 101);
+    text-shadow: 1px 1px 10px rgb(101, 255, 101);
+    border-bottom: 2px solid whitesmoke;
+}
+
+#navbar ul li a:active {
+    color: rgb(101, 255, 101);
+    text-shadow: 1px 1px 10px rgb(101, 255, 101);
+    transition: all 0.1s ease-in-out;
+}
+
+#navbar ul li:active,
+#navbar ul li:hover {
+    scale: 1.1;
+    transition: all 0.3s ease-in-out;
+}
+
+#navbar img {
+    display: inline-block;
+    margin-left: -10px;
+    margin-top: -72px;
+    height: 250px;
+    width: 250px;
+}
+
+#navbar img:hover {
+    scale: 1.1;
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+/* Container */
+.social-icons {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+
+/* Base Icon Style */
+.social-icons .icon {
+    width: 55px;
+    height: 55px;
+    background: #7CFF6B;
+    /* parrot green */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 14px;
+    text-decoration: none;
+    color: #000;
+    /* black icon */
+    font-size: 22px;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Hover Glow Effect */
+.social-icons .icon:hover {
+    transform: translateY(-6px) scale(1.1);
+    box-shadow: 0 12px 25px rgba(124, 255, 107, 0.6);
+}
+
+/* Soft shine animation */
+.social-icons .icon::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: -100%;
+    left: 0;
+    background: rgba(255, 255, 255, 0.3);
+    transform: skewY(-20deg);
+    transition: 0.5s;
+}
+
+.social-icons .icon:hover::before {
+    top: 100%;
+}
+
+/* Individual hover glow colors */
+.social-icons .instagram:hover {
+    box-shadow: 0 12px 25px rgba(225, 48, 108, 0.4);
+}
+
+.social-icons .twitter:hover {
+    box-shadow: 0 12px 25px rgba(29, 161, 242, 0.4);
+}
+
+.social-icons .facebook:hover {
+    box-shadow: 0 12px 25px rgba(66, 103, 178, 0.4);
+}
+
+.social-icons .tiktok:hover {
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.6);
+}
+
+/* BUTTON SECTION */
+
+.login {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.login a {
+    text-decoration: none;
+}
+
+a .btn1 {
+    background-color: transparent;
+    color: white;
+    border: 2px solid rgb(101, 255, 101);
+    border-radius: 30px;
+    padding: 15px 30px;
+    font-family: 'Ubuntu', 'sans-serif';
+    font-size: 1.2rem;
+    transition: all 0.3s ease-in-out;
+}
+
+a .btn1:hover {
+    background-color: rgb(101, 255, 101);
+    color: black;
+    border: 2px solid transparent;
+    box-shadow: 0 8px 20px rgba(124, 255, 107, 0.6);
+    cursor: pointer;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    .social-icons .icon {
+        width: 45px;
+        height: 45px;
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 400px) {
+    .social-icons {
+        gap: 30px;
+    }
+}
+.para p {
+    font-family: 'Ubuntu', 'sans-serif';
+    border: 2px solid rgb(101, 255, 101);
+    border-radius: 30px;
+    border-top: transparent;
+    border-bottom: transparent;
+    padding: 50px;
+    width: 1200px;
+    display: block;
+    margin: auto;
+    color: white;
+    margin-top: 70px;
+    text-align: center;
+}

@@ -1,0 +1,233 @@
+/* CSS UNIVERSAL RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    object-fit: contain;
+}
+
+/* CSS BODY SECTION */
+
+body {
+    background-color: black;
+}
+
+/* NAVIGATION BAR SETTINGS */
+
+.hamburger,
+.nav-links {
+    display: none;
+}
+
+.hr {
+    display: none;
+}
+
+#navbar {
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    height: 103px;
+}
+
+#navbar::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    background-color: black;
+    border-top: 2px solid rgb(101, 255, 101);
+    border-bottom: 2px solid rgb(101, 255, 101);
+    z-index: -2;
+}
+
+#navbar ul {
+    list-style: none;
+    display: flex;
+    margin-top: 41px;
+    margin-left: 500px;
+    margin-left: auto;
+}
+
+#navbar ul li {
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+#navbar ul li a {
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    font-family: 'Capriola', 'sans-serif';
+    font-size: 1.0.5rem;
+    padding: 10px;
+}
+
+#navbar ul li a:hover {
+    color: rgb(101, 255, 101);
+    text-shadow: 1px 1px 10px rgb(101, 255, 101);
+    border-bottom: 2px solid whitesmoke;
+}
+
+#navbar ul li a:active {
+    color: rgb(101, 255, 101);
+    text-shadow: 1px 1px 10px rgb(101, 255, 101);
+    transition: all 0.1s ease-in-out;
+}
+
+#navbar ul li:active,
+#navbar ul li:hover {
+    scale: 1.1;
+    transition: all 0.3s ease-in-out;
+}
+
+#navbar img {
+    display: inline-block;
+    margin-left: -10px;
+    margin-top: -72px;
+    height: 250px;
+    width: 250px;
+}
+
+#navbar img:hover {
+    scale: 1.1;
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+/* INFORMATION SECTION */
+
+/* Section Background */
+.information {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    padding: 140px 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Main Form Box */
+.information .box {
+    width: 100%;
+    max-width: 650px;
+}
+
+.information .more {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(14px);
+    padding: 35px;
+    border-radius: 22px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.35);
+}
+
+/* Labels */
+.information label {
+    display: block;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 700;
+    margin: 16px 0 8px;
+    letter-spacing: 0.5px;
+}
+
+/* Inputs + Textarea + Select */
+.information .vehicles,
+.information select,
+.information textarea {
+    width: 95.2%;
+    padding: 14px 16px;
+    border-radius: 12px;
+    border: 1px solid #555;
+    background: rgba(0, 0, 0, 0.75);
+    color: #ffffff;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+/* Focus Effect */
+.information .vehicles:focus,
+.information select:focus,
+.information textarea:focus {
+    border-color: #ffffff;
+    box-shadow: 0 0 12px rgba(255, 255, 255, 0.35);
+    transform: scale(1.01);
+}
+
+/* Textarea */
+.information textarea {
+    resize: none;
+}
+
+/* Buttons */
+#reset,
+#submit {
+    width: 95.2%;
+    cursor: pointer;
+    font-weight: bold;
+    border: none;
+    margin-top: 5px;
+}
+
+/* Reset Button */
+#reset {
+    background: #222;
+    color: #fff;
+}
+
+#reset:hover {
+    background: #444;
+}
+
+/* Submit Button */
+#submit {
+    background: #ffffff;
+    color: #000000;
+}
+
+#submit:hover {
+    background: #d9d9d9;
+    transform: translateY(-2px);
+}
+
+/* Dropdown */
+.information select option {
+    background: #000;
+    color: #fff;
+}
+
+.more h2 {
+    font-family: 'Capriola', 'sans-serif';
+    text-align: center;
+    color: rgb(101, 255, 101);
+}
+
+/* Sab fields same style */
+#reset,
+#submit,
+#type {
+    width: 100%;
+    padding: 14px 16px;
+    border-radius: 12px;
+    border: 1px solid #555;
+    background: rgba(0, 0, 0, 0.75);
+    color: #ffffff;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s ease;
+    margin-top: 6px;
+}
+
+.ftr {
+    text-align: center;
+    background-color: rgb(60, 255, 60);
+    font-family: 'Ubuntu', 'sans-serif';
+    margin-left: 15px;
+    margin-right: 15px;
+    border-radius: 5px;
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel | Horfhay Motors</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="card">
+            <h1>🚗 Admin Panel</h1>
+            <p>Add New Car</p>
+
+            <form id="carForm">
+
+                <input type="text" id="name" placeholder="Car Name" required>
+
+                <input type="text" id="price" placeholder="Price" required>
+
+                <input type="text" id="image" placeholder="Image URL" required>
+
+                <input type="text" id="desc" placeholder="Short Description" required>
+
+                <select id="category">
+                    <option value="new">New Car</option>
+                    <option value="used">Used Car</option>
+                </select>
+
+                <button type="submit">Add Car</button>
+
+            </form>
+
+            <button onclick="logout()" class="logout">Logout</button>
+
+        </div>
+
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+
+</html>

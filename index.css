@@ -1,0 +1,241 @@
+/* CSS UNIVERSAL RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    object-fit: contain;
+}
+
+/* CSS BODY SECTION */
+
+BODY {
+    background-color: black;
+}
+
+/* NAVIGATION BAR SETTINGS */
+
+.hamburger,
+.nav-links {
+    display: none;
+}
+
+#navbar {
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    height: 100px;
+}
+
+#navbar::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    background-color: black;
+    border-top: 2px solid rgb(101, 255, 101);
+    border-bottom: 2px solid rgb(101, 255, 101);
+    z-index: -2;
+}
+
+#navbar ul {
+    list-style: none;
+    display: flex;
+    margin-top: 41px;
+    margin-left: 500px;
+    margin-left: auto;
+}
+
+#navbar ul li {
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+#navbar ul li a {
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    font-family: 'Capriola', 'sans-serif';
+    font-size: 1.0.5rem;
+    padding: 10px;
+}
+
+#navbar ul li a:hover {
+    color: rgb(101, 255, 101);
+    text-shadow: 1px 1px 10px rgb(101, 255, 101);
+    border-bottom: 2px solid whitesmoke;
+}
+
+#navbar ul li a:active {
+    color: rgb(101, 255, 101);
+    text-shadow: 1px 1px 10px rgb(101, 255, 101);
+    transition: all 0.1s ease-in-out;
+}
+
+#navbar ul li:active,
+#navbar ul li:hover {
+    scale: 1.1;
+    transition: all 0.3s ease-in-out;
+}
+
+#navbar img {
+    display: inline-block;
+    margin-left: -10px;
+    margin-top: -72px;
+    height: 250px;
+    width: 250px;
+}
+
+#navbar img:hover {
+    scale: 1.1;
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+/* SEARCH BAR SETTINGS */
+
+.searching {
+    margin-top: 40px;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.searching input {
+    background-color: black;
+    padding: 10px;
+    border: 2px solid white;
+    color: white;
+    font-family: 'Ubuntu', 'sans-serif';
+    border-radius: 30px;
+    width: 500px;
+}
+
+.searching input:hover,
+.searching input:active {
+    border: 2px solid rgb(101, 255, 101);
+    color: white;
+    scale: 1.1;
+    transition: all 0.5s ease-in-out;
+}
+
+/* BACKGROUND IMAGE */
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin-top: -10px;
+}
+
+.bg {
+    height: 500px;
+    width: 1200px;
+    margin: auto;
+    border-radius: 40px;
+}
+
+.bg img {
+    height: 500px;
+    width: 1200px;
+    object-fit: cover;
+    border-radius: 40px;
+    box-shadow: 0 0 25px rgba(101, 225, 101, 0.4);
+}
+
+.hr1 {
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+/* HEADING SECTION */
+
+.header {
+    color: white;
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+.header h1 {
+    font-family: 'Capriola', 'sans-serif';
+    text-shadow: 1px 1px 50px rgb(101, 255, 101);
+}
+
+/* SHOWROOM COLLECTION */
+
+.showroom {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.cars {
+    height: 300px;
+    width: 430px;
+    margin: auto;
+    display: block;
+    margin-bottom: 150px;
+    border-radius: 20px;
+    box-shadow: 0 0 25px rgba(101, 225, 101, 0.4);
+}
+
+.cars img {
+    height: 300px;
+    width: 430px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.cars p,
+p1,
+p2 {
+    margin-top: 10px;
+    color: white;
+    display: flex;
+    font-family: 'Ubuntu', 'sans-serif';
+    line-height: 20px;
+    font-size: 0.90rem;
+}
+
+.cars p {
+    margin-top: 0px;
+}
+
+.cars p1 {
+    font-family: 'Ubuntu', 'sans-serif';
+}
+
+.cars span {
+    color: rgb(101, 255, 101);
+    font-size: 1rem;
+}
+
+.cars button {
+    padding: 5px;
+    margin-top: 5px;
+    background-color: transparent;
+    color: rgb(101, 255, 101);
+    border: 2px solid rgb(101, 255, 101);
+    border-radius: 10px;
+}
+
+.btn {
+    font-size: 0.80rem;
+}
+
+.cars button:hover,
+.cars button:active {
+    scale: 1.1;
+    cursor: pointer;
+}
+
+/* FOOTER SECTION */
+
+.ftr {
+    text-align: center;
+    background-color: rgb(60, 255, 60);
+    font-family: 'Ubuntu', 'sans-serif';
+    margin-left: 15px;
+    margin-right: 15px;
+    border-radius: 5px;
+}
